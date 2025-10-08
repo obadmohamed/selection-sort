@@ -11,3 +11,4 @@ def selection_sort(arr):
 numbers = [64, 25, 12, 22, 11]
 sorted_numbers = selection_sort(numbers)
 print(sorted_numbers)
+[11, 12, 22, 25, 64] الناتج 
